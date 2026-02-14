@@ -1,26 +1,21 @@
 ```text
 project-group-9-constructflow/
-├── constructflow/                 # Main application (React frontend)
-│   ├── public/                    # Static public assets
-│   │   └── logo.png
-│   ├── src/                       # Application source code
-│   │   ├── assets/                # Images and static assets
-│   │   │   └── react.svg
-│   │   ├── components/            # Reusable UI components
-│   │   ├── contexts/              # React context providers
-│   │   ├── pages/                 # Application pages (routes)
-│   │   ├── styles/                # CSS stylesheets
-│   │   ├── App.jsx                # Root application component
-│   │   └── main.jsx               # React entry point
-│   ├── tests/                     # Unit and integration tests
-│   │   ├── auth.test.jsx
-│   │   └── setupTests.js
-│   ├── firebase.js                # Firebase configuration
-│   ├── index.html                 # HTML entry point
-│   └── vite.config.js             # Vite build configuration
-├── deliverables/                  # Course submission documents
-│   └── Planning_Document.pdf
-├── package.json                   # Project dependencies
-└── README.md                      # Repository overview
+├── constructflow/              # Main application (React/Vite)
+│   ├── public/                 # Static public assets
+│   ├── src/                    # Application source code
+│   │   ├── __tests__/          # Unit/integration tests
+│   │   ├── assets/             # Images + static assets
+│   │   ├── components/         # Reusable UI components
+│   │   ├── contexts/           # Context providers (e.g., AuthContext)
+│   │   ├── pages/              # Route pages (Dashboards, Reports, etc.)
+│   │   ├── styles/             # CSS styles
+│   │   └── main.jsx            # React entry
+│   ├── index.html              # HTML entry
+│   ├── package.json            # Dependencies/scripts
+│   ├── vite.config.js          # Vite config
+│   └── README.md               # App-specific notes
+├── deliverables/               # Iteration submission documents
+│   └── Planning Document.pdf
+└── README.md                   # Repository overview
 ```
 
