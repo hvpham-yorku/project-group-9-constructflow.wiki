@@ -28,58 +28,58 @@ deliverables/
 🔹 Major Source Code Files
 * Application Entry & Configuration
 
-1.index.html
+1.index.html :
 Base HTML file that loads the React application.
 
-2.main.jsx
+2.main.jsx :
 Entry point that renders the React app into the DOM.
 
-3.App.jsx
+3.App.jsx :
 Root component that defines application routing and layout.
 
-4.vite.config.js
+4.vite.config.js :
 Configuration file for the Vite build tool.
 
-5.package.json
+5.package.json :
 Defines project dependencies, scripts, and metadata.
 
 * Core Logic & Services
 
-1.firebase.js
+1.firebase.js :
 Configures Firebase authentication and database services used by the app.
 
-2.AuthContext.jsx
+2.AuthContext.jsx :
 Manages global authentication state and user roles.
 
 * Key UI Components
 
-1.BlueprintCanvas.jsx
+1.BlueprintCanvas.jsx :
 Handles interactive blueprint rendering and section visualization.
 
-2.TaskList.jsx
+2.TaskList.jsx :
 Displays and manages assigned tasks for users.
 
-3.Sidebar.jsx
+3.Sidebar.jsx :
 Provides role-based navigation for managers and workers.
 
-4.AuthModal.jsx
+4.AuthModal.jsx :
 Handles user login and signup functionality.
 
 * Page Components
 
-1.LoginPage.jsx
+1.LoginPage.jsx :
 User authentication page.
 
-2.ManagerDashboard.jsx
+2.ManagerDashboard.jsx :
 Dashboard view for project managers.
 
-3.WorkerDashboard.jsx
+3.WorkerDashboard.jsx :
 Dashboard view for construction workers.
 
-4.ProjectsPage.jsx
+4.ProjectsPage.jsx :
 Displays and manages construction projects.
 
 🔹 Testing Files
 
-1.auth.test.jsx
+1.auth.test.jsx :
 Tests authentication-related functionality such as login and logout.
