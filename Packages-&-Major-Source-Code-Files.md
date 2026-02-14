@@ -13,13 +13,9 @@ Core source code for the application.
 Sub-packages:
 
 1) components/ : Reusable UI components used across the application
-
 2) pages/ : Page-level components corresponding to application routes
-
 3) contexts/ : Global state management using React Context
-
 4) styles/ : CSS stylesheets for pages and components
-
 5) assets/ : Images and static frontend assets
 
 __tests__/ : Unit and integration test files
