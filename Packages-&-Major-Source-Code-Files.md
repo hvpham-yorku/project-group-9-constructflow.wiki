@@ -1,5 +1,4 @@
-constructflow/
-
+constructflow/ :
 Main application directory containing the ConstructFlow frontend.
 
 constructflow/public/ :
