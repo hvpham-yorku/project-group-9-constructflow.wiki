@@ -2,15 +2,13 @@ constructflow/
 
 Main application directory containing the ConstructFlow frontend.
 
-constructflow/public/
-
+constructflow/public/ :
 Contains static public assets that are served directly.
 
 * Application logo
 * Redirect configuration for deployment
 
-constructflow/src/
-
+constructflow/src/ :
 Core source code for the application.
 
 Sub-packages:
