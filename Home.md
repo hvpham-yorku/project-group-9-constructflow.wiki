@@ -1,7 +1,7 @@
-Welcome to the project-group-9-constructflow wiki!
+# Constructflow
 
-ConstructFlow is a web-based construction project management system designed to manage plumbing, electrical, and HVAC workflows.
-The system separates responsibilities between project managers and construction workers, providing role-based dashboards, task tracking, blueprint visualization, and real-time authentication.
+ConstructFlow is a web-based work management system designed to manage plumbing, and electrical work.
+The system separates responsibilities between project managers and workers, providing role-based dashboards, task tracking, blueprint visualization, and materials tracking.
 
 This wiki documents:
 
