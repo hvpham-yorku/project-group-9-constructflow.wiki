@@ -41,6 +41,12 @@ Configuration file for the Vite build tool.
 5.package.json :
 Defines project dependencies, scripts, and metadata.
 
+6.README.md :
+Code to run the main application.
+
+7.firebase.js :
+Firebase setup to handle authentication and cloud databse for ConstructFlow.
+
 * Core Logic & Services
 
 1.firebase.js :
@@ -63,6 +69,18 @@ Provides role-based navigation for managers and workers.
 4.AuthModal.jsx :
 Handles user login and signup functionality.
 
+5.ProjectCard.jsx :
+Reusable card component for displaying individual project information.
+
+6.SectionCard.jsx :
+Card component representing a defined section a blueprint.
+
+7.Header.jsx :
+Top navigation header comment displayed across all pages.
+
+8. SignInGate.jsx :
+Security gate for pages that require login.
+
 * Page Components
 
 1.LoginPage.jsx :
@@ -77,6 +95,23 @@ Dashboard view for construction workers.
 4.ProjectsPage.jsx :
 Displays and manages construction projects.
 
+5.OrganizationPage.jsx :
+Shown to workers who don't belong to any organisation yet.
+
+6.SettingsPage.jsx :
+View profile info, update display name, change password, and delete account.
+
+7.WorkersPage.jsx :
+Manager-only page showing all workers in the current organisation.
+
+8.TasksPage.jsx :
+Page showing all the assigned tasks to the worker.
+
+9.BlueprintViewer.jsx :
+Role-aware blueprint page.
+
+10.WorkerOnboarding.jsx :
+Allows worker to join a project.
 🔹 Testing Files
 
 1.auth.test.jsx :
