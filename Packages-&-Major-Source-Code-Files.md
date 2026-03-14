@@ -116,3 +116,6 @@ Allows worker to join a project.
 
 1.auth.test.jsx :
 Tests authentication-related functionality such as login and logout.
+
+2.workflow.test.jsx :
+End-to-end workflow tests for ConstructFlow 
