@@ -1,121 +1,211 @@
-constructflow/ :
-Main application directory containing the ConstructFlow frontend.
+constructflow/
+- Main application directory containing the ConstructFlow frontend (React + Vite).
 
-constructflow/public/ :
-Contains static public assets that are served directly.
+constructflow/public/
+- Static public assets served directly by Vite.
+- Includes:
+  - favicon.svg (application logo)
+  - _redirects (deployment redirect configuration)
 
-* Application logo
-* Redirect configuration for deployment
+constructflow/src/
+- Core source code for the application.
 
-constructflow/src/ :
-Core source code for the application.
+Sub-packages inside src/
+------------------------
+components/
+- Reusable UI components used across the application.
+- Files:
+  - AuthModal.jsx
+  - BlueprintCanvas.jsx
+  - Header.jsx
+  - ProjectCard.jsx
+  - SectionCard.jsx
+  - Sidebar.jsx
+  - SignInGate.jsx
+  - TaskList.jsx
 
-Sub-packages:
+pages/
+- Route-level page components for manager/worker workflows.
+- Files:
+  - BlueprintViewer.jsx
+  - LoginPage.jsx
+  - ManagerDashboard.jsx
+  - MaterialsPage.jsx
+  - OrganizationPage.jsx
+  - ProjectsPage.jsx
+  - ReportsPage.jsx
+  - SettingsPage.jsx
+  - ShiftPlannerPage.jsx
+  - TasksPage.jsx
+  - WorkerDashboard.jsx
+  - WorkerOnboarding.jsx
+  - WorkerShiftsPage.jsx
+  - WorkersPage.jsx
 
-1) components/ : Reusable UI components used across the application
-2) pages/ : Page-level components corresponding to application routes
-3) contexts/ : Global state management using React Context
-4) styles/ : CSS stylesheets for pages and components
-5) assets/ : Images and static frontend assets
+contexts/
+- Global state management using React Context.
+- Files:
+  - AuthContext.jsx
 
-__tests__/ : Unit and integration test files
+styles/
+- CSS stylesheets for pages and components.
+
+assets/
+- Image/static frontend assets.
+- Files:
+  - react.svg
+
+utils/
+- Shared business/domain utility modules.
+- Files:
+  - inventoryDomain.js
+  - materialsConstants.js
+  - materialsRepository.js
+  - projectProgress.js
+
+__tests__/
+- Unit and integration test files (Vitest + Testing Library).
+- Files:
+  - auth.test.jsx
+  - inventory_domain.test.jsx
+  - materials_constants.test.jsx
+  - materials_integration.test.jsx
+  - materials_repository.test.jsx
+  - materials_ui.test.jsx
+  - project_progress_tracking.test.jsx
+  - shift_planner_manager.test.jsx
+  - worker_assigned_tasks_dashboard.test.jsx
+  - worker_clockin.test.jsx
+  - worker_clockout.test.jsx
+  - workflow.test.jsx
 
 deliverables/
-* Contains course-related submission documents such as planning reports.
+- Course-related submission documents (planning reports, logs, diagrams, peer review PDFs).
 
-🔹 Major Source Code Files
-* Application Entry & Configuration
 
-1.index.html :
-Base HTML file that loads the React application.
+Major Source Code Files
+=======================
 
-2.main.jsx :
-Entry point that renders the React app into the DOM.
+Application Entry & Configuration
+---------------------------------
+1. index.html
+- Base HTML file that loads the React application.
 
-3.App.jsx :
-Root component that defines application routing and layout.
+2. src/main.jsx
+- Entry point that renders the React app into the DOM.
 
-4.vite.config.js :
-Configuration file for the Vite build tool.
+3. src/App.jsx
+- Root component defining role-based routing and app shell wiring.
 
-5.package.json :
-Defines project dependencies, scripts, and metadata.
+4. vite.config.js
+- Vite configuration (build/test settings).
 
-6.README.md :
-Code to run the main application.
+5. package.json
+- Project metadata, scripts, and dependency definitions.
 
-7.firebase.js :
-Firebase setup to handle authentication and cloud databse for ConstructFlow.
+6. README.md (root and constructflow/README.md)
+- Project overview and setup/run/testing instructions.
 
-* Core Logic & Services
+7. src/firebase.js
+- Firebase initialization and exported services:
+  - auth (authentication)
+  - db (Firestore)
+  - storage (Firebase Storage)
 
-1.firebase.js :
-Configures Firebase authentication and database services used by the app.
+Core Logic & Services
+---------------------
+1. src/contexts/AuthContext.jsx
+- Manages authentication/session state, roles, and profile lifecycle.
 
-2.AuthContext.jsx :
-Manages global authentication state and user roles.
+2. src/utils/materialsRepository.js
+- Firestore CRUD and transactional logic for inventory/material assignment.
 
-* Key UI Components
+3. src/utils/inventoryDomain.js
+- Pure domain rules for inventory normalization/validation/deduction.
 
-1.BlueprintCanvas.jsx :
-Handles interactive blueprint rendering and section visualization.
+4. src/utils/projectProgress.js
+- Shared project/task/blueprint completion and status calculations.
 
-2.TaskList.jsx :
-Displays and manages assigned tasks for users.
+Key UI Components
+-----------------
+1. src/components/BlueprintCanvas.jsx
+- Interactive blueprint drawing and visualization canvas.
 
-3.Sidebar.jsx :
-Provides role-based navigation for managers and workers.
+2. src/components/TaskList.jsx
+- Task list rendering component.
 
-4.AuthModal.jsx :
-Handles user login and signup functionality.
+3. src/components/Sidebar.jsx
+- Role-based navigation for manager/worker users.
 
-5.ProjectCard.jsx :
-Reusable card component for displaying individual project information.
+4. src/components/AuthModal.jsx
+- Login/signup modal UI.
 
-6.SectionCard.jsx :
-Card component representing a defined section a blueprint.
+5. src/components/ProjectCard.jsx
+- Reusable project summary card.
 
-7.Header.jsx :
-Top navigation header comment displayed across all pages.
+6. src/components/SectionCard.jsx
+- Blueprint section card component.
 
-8. SignInGate.jsx :
-Security gate for pages that require login.
+7. src/components/Header.jsx
+- Top navigation/header component.
 
-* Page Components
+8. src/components/SignInGate.jsx
+- Guard UI for routes/features requiring sign-in.
 
-1.LoginPage.jsx :
-User authentication page.
+Page Components
+---------------
+1. src/pages/LoginPage.jsx
+- Authentication page.
 
-2.ManagerDashboard.jsx :
-Dashboard view for project managers.
+2. src/pages/ManagerDashboard.jsx
+- Dashboard for managers.
 
-3.WorkerDashboard.jsx :
-Dashboard view for construction workers.
+3. src/pages/WorkerDashboard.jsx
+- Dashboard for workers (assigned tasks/clock flows).
 
-4.ProjectsPage.jsx :
-Displays and manages construction projects.
+4. src/pages/ProjectsPage.jsx
+- Project listing, status/progress display, filtering.
 
-5.OrganizationPage.jsx :
-Shown to workers who don't belong to any organisation yet.
+5. src/pages/OrganizationPage.jsx
+- Organization create/join flow for onboarding.
 
-6.SettingsPage.jsx :
-View profile info, update display name, change password, and delete account.
+6. src/pages/SettingsPage.jsx
+- Account/profile/password and account management.
 
-7.WorkersPage.jsx :
-Manager-only page showing all workers in the current organisation.
+7. src/pages/WorkersPage.jsx
+- Manager page for worker management.
 
-8.TasksPage.jsx :
-Page showing all the assigned tasks to the worker.
+8. src/pages/TasksPage.jsx
+- Project task management and task-level material assignment.
 
-9.BlueprintViewer.jsx :
-Role-aware blueprint page.
+9. src/pages/BlueprintViewer.jsx
+- Role-aware blueprint view/edit workflow.
 
-10.WorkerOnboarding.jsx :
-Allows worker to join a project.
-🔹 Testing Files
+10. src/pages/ShiftPlannerPage.jsx
+- Manager shift planning/scheduling page.
 
-1.auth.test.jsx :
-Tests authentication-related functionality such as login and logout.
+11. src/pages/WorkerShiftsPage.jsx
+- Worker shift viewing page.
 
-2.workflow.test.jsx :
-End-to-end workflow tests for ConstructFlow 
+12. src/pages/MaterialsPage.jsx
+- Materials/inventory page shell.
+
+13. src/pages/WorkerOnboarding.jsx
+- Worker onboarding flow (project join UX).
+
+Testing Files (Major)
+---------------------
+1. src/__tests__/auth.test.jsx
+- Authentication behavior tests.
+
+2. src/__tests__/workflow.test.jsx
+- Broad workflow integration tests.
+
+3. src/__tests__/project_progress_tracking.test.jsx
+- Project progress calculation and status sync tests.
+
+4. src/__tests__/materials_integration.test.jsx
+- End-to-end material/inventory logic tests.
+
+5. src/__tests__/shift_planner_manager.test.jsx
+- Shift planning manager flow tests.
